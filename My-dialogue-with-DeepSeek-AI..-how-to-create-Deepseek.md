@@ -1,8 +1,4 @@
-Welcome to the Deepseek wiki!
-
-I decided to share my dialogue with DeepSeek AI.. how to create Deepseek... ))))))))))))))
-
-# chat name: Deepseek UWP app creation process
+# Dialogue/Chat name: Deepseek UWP app creation process
 
 _Hi! Please create simple UWP app that uses Deepseek api. I need XAML + C# code._
 
